@@ -1,0 +1,14 @@
+# DSC327 Group G16 — Public Safety (Chicago Crimes), Fall 2026
+# Athar Ali Khan (CIIT/SP24-BDS-008/ISB) & Touheed Bhatti (CIIT/SP24-BDS-051/ISB)
+# Minimum versions; install with: pip install -r requirements.txt
+pandas>=2.2
+numpy>=1.26
+plotly>=5.22
+streamlit>=1.45
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+requests>=2.32
+nbformat>=5.10
+reportlab>=4.2
+python-pptx>=0.6.23
