@@ -15,7 +15,7 @@ for two stakeholders — a **police commander** deciding where and when to send 
 **community leader** checking whether their area is over- or under-served relative to its
 population.
 
-**GitHub repository:** TO FILL BY TEAM — paste repository URL after pushing (see instructions below)
+**GitHub repository:** https://github.com/atharkakahail/DSC327-G16-Chicago-Crimes
 **Demo video (5 minutes):** TO FILL BY TEAM — paste video link after recording (script: `docs/demo_video_script.md`)
 
 ## Approach at a glance
