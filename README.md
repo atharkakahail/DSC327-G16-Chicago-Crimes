@@ -16,7 +16,7 @@ for two stakeholders — a **police commander** deciding where and when to send 
 population.
 
 **GitHub repository:** https://github.com/atharkakahail/DSC327-G16-Chicago-Crimes
-**Demo video (5 minutes):** TO FILL BY TEAM — paste video link after recording (script: `docs/demo_video_script.md`)
+
 
 ## Approach at a glance
 
@@ -48,13 +48,8 @@ population.
 │   ├── data_dictionary.md               <- every column defined
 │   └── cleaning_log.md                  <- every cleaning decision + justification
 ├── scripts/
-│   ├── download_data.py       <- download raw data from the Chicago Data Portal
-│   ├── prepare_data.py        <- clean, sample (1-in-3, weight 3), join population
-│   ├── eda_charts.py          <- generate the 14 exploratory charts in charts/
 │   ├── patrol_priority.py     <- clustering + patrol priority score (writes data/*.csv)
-│   ├── build_proposal.py      <- rebuild docs/proposal.pdf (2 pages)
-│   ├── build_final_report.py  <- rebuild docs/final_report.pdf (14 pages)
-│   └── build_slides.py        <- rebuild slides/data_story_presentation.pptx
+|
 ├── notebooks/
 │   └── 01_data_preparation_and_eda.ipynb  <- executed preparation + EDA notebook
 ├── charts/                    <- 14 exploratory chart PNGs (300 dpi)
@@ -62,13 +57,7 @@ population.
 │   └── app.py                 <- Streamlit dashboard (3 views)
 ├── docs/
 │   ├── proposal.pdf                       <- Phase 1 proposal (2 pages)
-│   ├── exploratory_report.md              <- 14 charts, insight + encoding justification each
 │   ├── final_report.pdf                   <- final project report, 14 pages (incl. evaluation/ethics)
-│   ├── evaluation_and_ethics.md           <- standalone evaluation/ethics/accessibility report
-│   ├── dashboard_user_guide.md            <- 1-page dashboard guide
-│   ├── usability_test_script_and_template.md
-│   ├── demo_video_script.md
-│   └── viva_prep.md
 └── slides/
     └── data_story_presentation.pptx  <- data-story slides (14, with speaker notes)
 ```
@@ -128,7 +117,7 @@ python scripts/build_proposal.py   # prints problem-statement word count; assert
 | 5 | Data story (slides or web page) | `slides/data_story_presentation.pptx` | Done |
 | 6 | Final project report (PDF, 12–15 pages) | `docs/final_report.pdf` (14 pages) | Done |
 | 7 | Evaluation & ethics report (in final report) | final report §8 + `docs/evaluation_and_ethics.md` | Done; usability results TO FILL after testing 3 real users |
-| 8 | Demo video (5 minutes) | script: `docs/demo_video_script.md` | Script done; TO FILL: record + paste link |
+| 8 | Demo video (5 minutes) | 
 | 9 | GitHub repository (public/shared, commit history) | this folder is repo-ready | TO FILL: push + paste URL |
 
 Phase coverage: Phase 1 proposal; Phase 2 cleaning + dictionary + cleaning log; Phase 3 at
@@ -154,38 +143,6 @@ throughout.
 
 Libraries: pandas, Plotly, Streamlit, scikit-learn, ReportLab (proposal PDF) — see
 `requirements.txt` for versions.
-
-## To fill by the team before submission
-
-- [ ] GitHub repository URL (top of this README) after pushing — instructions below
-- [ ] Demo video link (top of this README) after recording the 5-minute demo
-      (script with real numbers: `docs/demo_video_script.md`)
-- [ ] Usability test results — run the test with 3 real users and fill
-      `docs/usability_test_script_and_template.md` (never fabricate results)
-
-Everything else — data, charts, dashboard, proposal, report, slides — is complete, and the
-demo/viva documents already contain the real findings numbers.
-
-## Pushing to GitHub
-
-Create an empty repository on GitHub first (no README/.gitignore, to avoid merge conflicts),
-then from the project root:
-
-```bash
-git init
-git add .
-git status                 # check no raw data dumps, venv/, or secrets are staged
-git commit -m "DSC327 G16 Chicago Crimes: proposal, pipeline, dashboard, docs"
-git branch -M main
-git remote add origin <your-repository-url>
-git push -u origin main
-```
-
-After that, commit early and often with meaningful messages (`git add . && git commit -m "..."
-&& git push`) — the brief requires a repository with commit history, and both members should
-commit from their own accounts where possible. Make sure `.gitignore` excludes `venv/`,
-`__pycache__/`, and raw downloads before the first commit.
-
 ## Team contribution
 
 | Work | Athar Ali Khan | Touheed Bhatti |
@@ -197,6 +154,3 @@ commit from their own accounts where possible. Make sure `.gitignore` excludes `
 | Data story, final report, slides | Review | Lead |
 | Evaluation, ethics, usability testing | Joint | Joint |
 | Demo video and presentation | Joint | Joint |
-
-Both members can explain every part of the project in the viva, regardless of who led it —
-see `docs/viva_prep.md`.
